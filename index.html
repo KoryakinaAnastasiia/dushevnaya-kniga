@@ -14,7 +14,7 @@
   </head>
   <body>
     <header>
-      <a href="index.html">Душевная книга</a>
+      <a href="/">Душевная книга</a>
       <nav>
         <ul>
           <li><a href="#how-it-works">Как это работает</a></li>
@@ -55,7 +55,7 @@
       <section id="how-it-works">
         <p>——Как это работает</p>
         <h2>Три шага до хорошей книги</h2>
-        <ul>
+        <ol>
           <li>
             <h3>Отметьте прочитанное</h3>
             <p>
@@ -77,9 +77,9 @@
               открыть друзьям или всем.
             </p>
           </li>
-        </ul>
+        </ol>
       </section>
-      <section>
+      <section id="collections">
         <p>——Подборки</p>
         <h2>Что читают в Душевной книге</h2>
         <p>
@@ -87,7 +87,7 @@
           доме.
         </p>
         <article>
-          <img src="/img/cover-sad.png" alt="book" />
+          <img src="img/cover-sad.webp" alt="book" />
           <div>
             <p>Роман</p>
             <h3>Сад за северной стеной</h3>
@@ -100,7 +100,7 @@
           </div>
         </article>
         <article>
-          <img src="/img/cover-tishina.png" alt="book" />
+          <img src="img/cover-tishina.webp" alt="" aria-hidden="true" />
           <div>
             <p>Эссе</p>
             <h3>
@@ -116,7 +116,7 @@
           </div>
         </article>
         <article>
-          <img src="/img/cover-sol.png" alt="book" />
+          <img src="img/cover-sol.webp" alt="book" />
           <div>
             <p>Повесть</p>
             <h3>Соль</h3>
@@ -126,7 +126,7 @@
           </div>
         </article>
         <article>
-          <img src="/img/cover-parom.png" alt="book" />
+          <img src="img/cover-parom.webp" alt="book" />
           <div>
             <p>Детектив</p>
             <h3>Последний паром на Ладогу</h3>
@@ -139,7 +139,7 @@
           </div>
         </article>
         <article>
-          <img src="/img/cover-pisma.png" alt="book" />
+          <img src="img/cover-pisma.webp" alt="book" />
           <div>
             <p>Роман</p>
             <h3>Сто писем без адреса</h3>
@@ -152,7 +152,7 @@
           </div>
         </article>
         <article>
-          <img src="/img/cover-karta.png" alt="book" />
+          <img src="img/cover-karta.webp" alt="book" />
           <div>
             <p>Нон-фикшн</p>
             <h3>Карта ветров</h3>
@@ -165,7 +165,7 @@
           </div>
         </article>
       </section>
-      <section>
+      <section id="reviews">
         <p>——Отзывы</p>
         <h2>Что говорят первые читатели</h2>
         <ul>
@@ -246,7 +246,62 @@
           Первыми подборки получат те, кто оставит почту сейчас. Без спама —
           одно письмо, когда откроемся.
         </p>
-        <article></article>
+        <form>
+          <label>
+            <span>Имя</span>
+            <input type="text" name="username" placeholder="Anna" />
+          </label>
+          <label for="email">Email</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            placeholder="anna@example.com"
+            required
+          />
+          <div>
+            <label for="genre">Любимый жанр</label>
+            <select id="genre" name="genre">
+              <option value="genre">Современная проза</option>
+              <option value="genre">Фэнтези</option>
+              <option value="genre">Фантастика</option>
+            </select>
+            <label>
+              <input type="checkbox" name="agree" value="yes" required />
+              Хочу получать письма о запуске.
+              <a href="" target="_blank">Политика конфиденциальности</a>
+            </label>
+          </div>
+          <button>Записаться</button>
+        </form>
+      </section>
+      <section class="footer">
+        <div>
+          <div>
+            <a href="/">Душевная книга</a>
+            <p>Подбираем книги по вашему вкусу</p>
+          </div>
+          <div>
+            <p>Продукт</p>
+            <a href="#how-it-works">Как это работает</a>
+            <a href="#collections">Подборки</a>
+            <a href="#signup">Ранний доступ</a>
+          </div>
+          <div>
+            <p>Помощь</p>
+            <a href="#questions">Вопросы</a>
+            <a href="">Политика конфиденциальности</a>
+          </div>
+          <div>
+            <p>Контакты</p>
+            <a href="">Telegram</a>
+            <a href="">Почта</a>
+          </div>
+        </div>
+        <div>
+          <p>© 2026 Душевная книга</p>
+          <a href="">Политика конфиденциальности</a>
+        </div>
       </section>
     </main>
   </body>
